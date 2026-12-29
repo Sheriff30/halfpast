@@ -1,0 +1,233 @@
+{
+  "app": {
+    "name": "Halfpast",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "notification": "Notification",
+    "page": "Page {page}",
+    "nextPage": "Next page",
+    "previousPage": "Previous page",
+    "failed": "That didn’t go through. Check your connection and try again.",
+    "loadFailed": "We couldn’t load this.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "save": "Save",
+    "delete": "Delete"
+  },
+  "nav": {
+    "main": "Main menu",
+    "open": "Open the menu",
+    "settings": "Settings",
+    "bookings": "Bookings",
+    "kinds": "Meetings",
+    "hours": "Hours"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "signOut": "Sign out",
+    "guest": "Guest",
+    "leaveDemo": "Leave the demo"
+  },
+  "landing": {
+    "title": "Stop asking when works for you",
+    "text": "Send one link. People see when you are free, on their own clock, and pick a time.",
+    "try": "Try it now",
+    "pick": "Pick a time",
+    "week": {
+      "title": "Your week, filled in by other people",
+      "text": "You set the hours. They choose from what is left. Nobody writes “does Tuesday work?” ever again."
+    },
+    "answers": {
+      "zones": {
+        "title": "They are nine hours away",
+        "text": "You see your clock and they see theirs, on the right day, even when the clocks change."
+      },
+      "twice": {
+        "title": "Two people press the same time",
+        "text": "The first one gets it. The other is told at once and picks another."
+      },
+      "gap": {
+        "title": "You need to breathe between calls",
+        "text": "Set some free time around each meeting, and take whole days off."
+      },
+      "cancel": {
+        "title": "Something came up",
+        "text": "Everyone who books gets a link of their own, to put it in a calendar or cancel it. No account needed."
+      }
+    }
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "badEmail": "Enter a valid email address.",
+    "noPassword": "Enter your password.",
+    "noName": "Enter a name.",
+    "shortPassword": "Use at least {count} characters.",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back. Sign in to continue.",
+      "submit": "Sign in",
+      "forgot": "Forgot your password?",
+      "new": "New here?",
+      "invalid": "The email or password is incorrect.",
+      "failed": "We couldn’t sign you in. Check your connection and try again."
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check {email} for a link to confirm your account, then sign in.",
+      "weak": "That password is too easy to guess. Try a longer one.",
+      "failed": "We couldn’t create your account. Check your connection and try again."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account for {email}, a link is on its way.",
+      "failed": "We couldn’t send the link. Check your connection and try again.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password",
+      "failed": "This link has expired or was already used. Ask for a new one.",
+      "again": "Send a new link"
+    }
+  },
+  "settings": {
+    "text": "How the app looks and reads.",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "language": "Language",
+    "name": "Your name",
+    "nameHint": "What people see when they book.",
+    "slug": "Your link ends in",
+    "slugHint": "Small letters, numbers and dashes.",
+    "badSlug": "Use 3 to 40 small letters, numbers or dashes.",
+    "takenSlug": "Someone has this one. Try another.",
+    "timezone": "Your timezone",
+    "saved": "Saved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "demo": {
+    "title": "Demo",
+    "open": "Try the demo, no account needed",
+    "banner": "This is a demo only you can see.",
+    "loading": "Setting up your demo…",
+    "failed": "The demo couldn’t start",
+    "failedText": "Check your connection and try again."
+  },
+  "bookings": {
+    "zone": "Times are in {zone}.",
+    "link": "Your booking link",
+    "see": "See it",
+    "show": "Which bookings to show",
+    "coming": "Coming up",
+    "past": "Past",
+    "comingNone": "Nothing booked yet",
+    "pastNone": "Nothing here yet",
+    "empty": "Send your link to someone and their booking shows up here.",
+    "cancel": "Cancel",
+    "cancelOf": "Cancel the booking of {name}",
+    "off": "Cancelled",
+    "cancelled": "The booking is cancelled.",
+    "ask": "Cancel with {name}?",
+    "askText": "The time opens up again. Let them know: Halfpast doesn’t send emails."
+  },
+  "kinds": {
+    "first": "Quick call",
+    "text": "What people can book, and how long it takes.",
+    "add": "New meeting",
+    "edit": "Change the meeting",
+    "min": "min",
+    "minutes": "{count} minutes | {count} minute | {count} minutes",
+    "title": "Title",
+    "noTitle": "Give it a title.",
+    "about": "What it is about",
+    "length": "Length",
+    "gap": "Free time around it",
+    "noGap": "None",
+    "place": "Where",
+    "placeHint": "A room, a phone number or a video link.",
+    "open": "Open to bookings",
+    "closed": "Closed",
+    "openOf": "{title} is open to bookings",
+    "editOf": "Change {title}",
+    "removeOf": "Delete {title}",
+    "ask": "Delete {title}?",
+    "askText": "Nobody can book it any more. What is already booked stays.",
+    "emptyTitle": "Nothing to book",
+    "emptyText": "Add a meeting and people can book it from your link."
+  },
+  "hours": {
+    "text": "When you are free each week, in {zone}.",
+    "closed": "Not free",
+    "starts": "{day} from",
+    "ends": "{day} until",
+    "add": "More hours on {day}",
+    "remove": "Remove {day} from {time}",
+    "save": "Save the hours",
+    "saved": "Your hours are saved.",
+    "backwards": "Each stretch has to end after it starts.",
+    "overlap": "Two stretches on the same day run into each other."
+  },
+  "off": {
+    "title": "Days off",
+    "text": "Nobody can book these.",
+    "day": "A day off",
+    "add": "Add",
+    "remove": "Work on {day} after all"
+  },
+  "book": {
+    "title": "Book a time",
+    "with": "Book a time with {name}",
+    "choose": "What would you like to book?",
+    "other": "Book something else",
+    "day": "Choose a day",
+    "time": "Choose a time",
+    "previous": "Previous month",
+    "next": "Next month",
+    "full": "Nothing free on this day.",
+    "zone": "Times are in {zone}, where you are.",
+    "theirs": "They are in {zone}.",
+    "change": "Another time",
+    "note": "Anything they should know?",
+    "confirm": "Book it",
+    "gone": "Someone just took that time. Choose another.",
+    "nobodyTitle": "Nobody has this link",
+    "nobodyText": "Check it for a typo, or ask for it again.",
+    "closedTitle": "Nothing to book right now",
+    "closedText": "Try again later, or ask them directly."
+  },
+  "ticket": {
+    "title": "Your booking",
+    "booked": "You are booked with {name}",
+    "off": "This booking is cancelled",
+    "over": "You met {name}",
+    "when": "When",
+    "what": "What",
+    "where": "Where",
+    "save": "Add it to my calendar",
+    "keep": "Keep this page’s link: it is how you come back to the booking.",
+    "cancel": "Cancel the booking",
+    "ask": "Cancel this booking?",
+    "askText": "The time goes to someone else. You can always book again.",
+    "goneTitle": "No such booking",
+    "goneText": "Check the link for a typo."
+  }
+}
