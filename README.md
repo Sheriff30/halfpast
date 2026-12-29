@@ -2,7 +2,7 @@
 
 A scheduling link. You set the hours when you are free; people open your link, see the free times on their own clock, and book one.
 
-**Live:** https://LIVE
+**Live:** https://halfpast-seven.vercel.app
 
 ## What it does
 
